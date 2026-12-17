@@ -10,7 +10,7 @@ INSERT INTO Students VALUES
 (102, 'Monika', 'CSE', 90),
 (103, 'Jyothsna', 'ECE', 85),
 (104, 'Ravi', 'IT', 88),
-(105, 'Kiran', 'CSE', 92);
+(105, 'sita', 'CSE', 92);
 
 ALTER TABLE Students
 ADD Email VARCHAR(100);
